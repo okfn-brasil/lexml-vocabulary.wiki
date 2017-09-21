@@ -26,8 +26,21 @@ A revisão teria o suporte e desenvolvimento de uma base de dados SQL que passar
 
 ----
 
+## Decisões de projeto
+... Usar PostgreSQL v9.6+ e representação JSON-LD complementando a representação tabular do tesauro... Uso da Wikidata para mapear as principais entidades...
+
 ## Bugs na versão 1
-...
+... 
+
+### Bugs gerais de conversão
+
+Conforme [respostas da comunidade Stack](https://stackoverflow.com/q/18631580/287948) temos as seguintes ferramentas, todas as 3 oferecendo respostas e erros diferentes,
+
+* **rdf-translator.appspot.com**: autoridade e tipoDocumento, por serem arquivos pequenos, puderam ser testados com http://rdf-translator.appspot.com/  que gerou JSON-LD consistente porém sem labels e IDs esperados.
+
+* **[RDFLib](https://github.com/RDFLib/rdflib)**: .. falta testar
+
+* **Apache.Jena/riot**: testes parciais ainda falta discutir... Alguns bugs abaixo. (o @context aparece depois de @graph).
 
 ### autoridade.rdf.xml
 
