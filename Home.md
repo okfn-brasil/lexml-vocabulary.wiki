@@ -5,6 +5,8 @@ Lembretes
 
 * Documentação em docs e docs/pt para depois tratar com mkdocs
 
+* Copiar versão 1 aqui numa pasta _dumps
+
 * ...
 
 -----
@@ -22,4 +24,13 @@ A revisão consiste de:
 
 A revisão teria o suporte e desenvolvimento de uma base de dados SQL que passaria também a ser o integrador e gerador dos arquivos-fonte.
 
+----
 
+## Bugs na versão 1
+...
+
+### autoridade.rdf.xml
+
+* `<skos:Concept rdf:about="federal" rdf:id="2">` WARN  riot, {W103} rdf:id is not a recognized RDF property or type.
+
+* `<skos:prefLabel xml:lang="pt-BR" rdf:nodeID="label_5" lexml:faceta="Federal">Federal</skos:prefLabel>` ERROR riot    {E201} The attributes on this property element, are not permitted with any content; expecting end element tag.
