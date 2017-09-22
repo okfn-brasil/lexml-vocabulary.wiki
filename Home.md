@@ -1,5 +1,7 @@
 Welcome to the lexml-vocabulary wiki!
 
+Our [official drafts here](https://docs.google.com/document/d/1wZ2B4nmw9EZ-XlxqY6u2qj0C8p96d4hFXwWUApwL6Ic/).
+ 
 Lembretes
 
 
