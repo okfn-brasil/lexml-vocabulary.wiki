@@ -28,8 +28,8 @@ São Luiz do Paraitinga    | SP    | Q1646919  | br;sao.paulo;sao.luiz.paraiting
 Serra Caiada              | RN    | Q2298053  | br;rio.grande.norte;serra.caiada
 Tacima                    | PB    | Q1816133  | br;paraiba;tacima
 
-A listagem acima foi obtida por verificação na base SQL,
-
+A listagem acima foi obtida por comparação com o *dataset* https://github.com/datasets-br/city-codes 
+A  verificação na base SQL foi realizada com o seguinte código:
 ```sql
 SELECT * FROM tmpcsv_cities_wiki_lex WHERE lexlabel NOT IN (
   SELECT w.lexlabel  from tmpcsv_lexml_loc l INNER JOIN tmpcsv_cities_wiki_lex w ON w.lexlabel=l.about 
