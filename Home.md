@@ -4,6 +4,7 @@ Our [official drafts here](https://docs.google.com/document/d/1wZ2B4nmw9EZ-XlxqY
  
 Lembretes
 
+* Para tornar a sua vida mais fácil com CSV, use CSVkit, http://csvkit.rtfd.org
 
 * Documentação em docs e docs/pt para depois tratar com mkdocs
 
