@@ -3,6 +3,7 @@ Welcome to the lexml-vocabulary wiki!
 Our [official drafts here](https://docs.google.com/document/d/1wZ2B4nmw9EZ-XlxqY6u2qj0C8p96d4hFXwWUApwL6Ic/).
  
 Lembretes
+* Versionamento e API/repositorio de referência http://semver.org/
 
 * [planilha com vocabulários v1](https://docs.google.com/spreadsheets/d/1FbRVToE2Yu2I7_jfL0mD_MaxWe-m9aKM6ukPqkpju64/).
 
@@ -11,6 +12,8 @@ Lembretes
 * Documentação em docs e docs/pt para depois tratar com mkdocs
 
 * Copiar versão 1 aqui numa pasta _dumps
+
+* ... infraestrutura independente para serviços http://okfnlabs.org/about/resources/
 
 * ...
 
